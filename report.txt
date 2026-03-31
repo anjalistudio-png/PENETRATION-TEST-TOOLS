@@ -1,0 +1,8 @@
+=== Pentest Report ===
+
+Open Ports:
+445 → Unknown Service
+135 → Unknown Service
+
+Brute Force Result:
+admin
